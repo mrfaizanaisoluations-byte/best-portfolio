@@ -276,6 +276,7 @@
      data-video="https://www.youtube.com/embed/VIDEO_ID"
      ------------------------------------------------------------------ */
   const modal = document.getElementById("videoModal");
+  if (!modal) return;
   const frame_ = document.getElementById("modalFrame");
   const modalTitle = document.getElementById("modalTitle");
   let lastFocus = null;
