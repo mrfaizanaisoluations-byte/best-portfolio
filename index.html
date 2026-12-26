@@ -173,9 +173,8 @@
         </div>
 
         <div class="split__media reveal" style="--d:.2s">
-          <div class="video-tile video-tile--wide">
-            <span class="video-tile__bg video-tile__bg--1"></span>
-            <span class="video-tile__label">Introduction video coming soon</span>
+          <div class="intro-photo">
+            <img src="intro.png" alt="Faizan Zafar presenting AI automation solutions" loading="lazy" />
           </div>
         </div>
       </div>
@@ -218,6 +217,69 @@
               <p>Leads from Instagram and Gmail are captured in one place, qualified by an AI agent, and moved into a 24-hour follow-up sequence automatically.</p>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKFLOW SHOWCASE (auto-scrolling strip) -->
+    <section class="section wf-section" id="workflows">
+      <div class="container">
+        <div class="section-head section-head--stack reveal">
+          <p class="eyebrow">Workflow Showcase</p>
+          <h2 class="h2 h2--sm">Automation workflows from real builds.</h2>
+          <p class="lead lead--sm">Each screenshot shows the actual n8n node structure behind the system. Hover to pause.</p>
+        </div>
+      </div>
+      <div class="wf-strip" aria-label="Workflow screenshots">
+        <div class="wf-track" data-marquee>
+          <figure class="wf-item">
+            <div class="wf-item__media"><img src="workflow-1.jpeg" alt="Automated Email Sequences &amp; Follow-Ups workflow in n8n" loading="lazy" /></div>
+            <figcaption>
+              <span class="pill">Email Automation</span>
+              <h3>Automated Email Sequences &amp; Follow-Ups</h3>
+              <p>Schedules personalized emails from Google Sheets, checks for replies, and sends follow-ups in the same thread when a contact hasn't responded.</p>
+            </figcaption>
+          </figure>
+          <figure class="wf-item">
+            <div class="wf-item__media"><img src="workflow-2.jpeg" alt="AI Email Classification &amp; Labeling workflow in n8n" loading="lazy" /></div>
+            <figcaption>
+              <span class="pill">AI Classification</span>
+              <h3>AI Email Classification &amp; Labeling</h3>
+              <p>Uses AI to categorize incoming Gmail messages into customer support, billing, and promotions, then applies the right label and response.</p>
+            </figcaption>
+          </figure>
+          <figure class="wf-item">
+            <div class="wf-item__media"><img src="workflow-3.jpeg" alt="Real Estate Lead Response &amp; Follow-Up workflow in n8n" loading="lazy" /></div>
+            <figcaption>
+              <span class="pill">Real Estate</span>
+              <h3>Real Estate Lead Response &amp; Follow-Up</h3>
+              <p>Captures inquiries from web forms and email, responds using property listings, tracks leads, and alerts the owner when a lead is serious.</p>
+            </figcaption>
+          </figure>
+          <figure class="wf-item">
+            <div class="wf-item__media"><img src="workflow-4.jpeg" alt="Email Verification &amp; Validation workflow in n8n" loading="lazy" /></div>
+            <figcaption>
+              <span class="pill">Data Quality</span>
+              <h3>Email Verification &amp; Validation</h3>
+              <p>Checks email formatting and mail-server records before API verification, and records each result in Airtable before outreach.</p>
+            </figcaption>
+          </figure>
+          <figure class="wf-item">
+            <div class="wf-item__media"><img src="workflow-5.jpeg" alt="Cold Email Outreach &amp; Reply Tracking workflow in n8n" loading="lazy" /></div>
+            <figcaption>
+              <span class="pill">Outreach</span>
+              <h3>Cold Email Outreach &amp; Reply Tracking</h3>
+              <p>Personalizes cold emails, tracks replies, runs a five-stage follow-up sequence, and stops follow-ups once a contact responds.</p>
+            </figcaption>
+          </figure>
+          <figure class="wf-item">
+            <div class="wf-item__media"><img src="workflow-6.jpeg" alt="WhatsApp AI Real Estate Agent workflow in n8n" loading="lazy" /></div>
+            <figcaption>
+              <span class="pill">WhatsApp</span>
+              <h3>WhatsApp AI Real Estate Agent</h3>
+              <p>Handles property inquiries through text and voice notes, checks listings, replies in text or audio, and alerts the owner on hot leads.</p>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -321,85 +383,6 @@
             <span class="pill">Agents</span>
             <h3>AI Agents &amp; Workflow Automation</h3>
             <p>Agents that read a situation, make a decision within clear rules, and carry out multi-step tasks across your tools.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- WORKFLOW SHOWCASE -->
-    <section class="section" id="workflows">
-      <div class="container">
-        <div class="section-head section-head--stack reveal">
-          <p class="eyebrow">Workflow Showcase</p>
-          <h2 class="h2">Automation workflows from real builds.</h2>
-          <p class="lead lead--sm">Each screenshot shows the actual n8n node structure behind the system.</p>
-        </div>
-
-        <div class="grid grid--2">
-          <article class="workflow-card reveal" data-tilt>
-            <div class="workflow-card__media">
-              <img src="workflow-1.jpeg" alt="Automated Email Sequences and Follow-Ups workflow in n8n" loading="lazy" />
-            </div>
-            <div class="workflow-card__body">
-              <span class="pill">Email Automation</span>
-              <h3>Automated Email Sequences &amp; Follow-Ups</h3>
-              <p>Schedules personalized emails from Google Sheets, checks for replies, and sends follow-ups in the same thread when a contact hasn't responded.</p>
-            </div>
-          </article>
-
-          <article class="workflow-card reveal" style="--d:.05s" data-tilt>
-            <div class="workflow-card__media">
-              <img src="workflow-2.jpeg" alt="AI Email Classification and Labeling workflow in n8n" loading="lazy" />
-            </div>
-            <div class="workflow-card__body">
-              <span class="pill">AI Classification</span>
-              <h3>AI Email Classification &amp; Labeling</h3>
-              <p>Uses AI to categorize incoming Gmail messages into customer support, billing, and promotions, then applies the appropriate label and triggers a category-specific response.</p>
-            </div>
-          </article>
-
-          <article class="workflow-card reveal" data-tilt>
-            <div class="workflow-card__media">
-              <img src="workflow-3.jpeg" alt="Real Estate Lead Response and Follow-Up workflow in n8n" loading="lazy" />
-            </div>
-            <div class="workflow-card__body">
-              <span class="pill">Real Estate</span>
-              <h3>Real Estate Lead Response &amp; Follow-Up</h3>
-              <p>Captures inquiries from web forms and email, responds using property listings, and tracks leads in Google Sheets. The workflow follows up on open inquiries and alerts the owner when a lead is serious.</p>
-            </div>
-          </article>
-
-          <article class="workflow-card reveal" style="--d:.05s" data-tilt>
-            <div class="workflow-card__media">
-              <img src="workflow-4.jpeg" alt="Email Verification and Validation workflow in n8n" loading="lazy" />
-            </div>
-            <div class="workflow-card__body">
-              <span class="pill">Data Quality</span>
-              <h3>Email Verification &amp; Validation</h3>
-              <p>Checks email formatting and mail-server records before running an API verification. It records each result in Airtable so outreach lists can be reviewed before sending.</p>
-            </div>
-          </article>
-
-          <article class="workflow-card reveal" data-tilt>
-            <div class="workflow-card__media">
-              <img src="workflow-5.jpeg" alt="Cold Email Outreach and Reply Tracking workflows in n8n" loading="lazy" />
-            </div>
-            <div class="workflow-card__body">
-              <span class="pill">Outreach</span>
-              <h3>Cold Email Outreach &amp; Reply Tracking</h3>
-              <p>Personalizes cold emails, tracks incoming replies, and manages a five-stage follow-up sequence. When a contact responds, the workflow updates their status and stops further follow-ups.</p>
-            </div>
-          </article>
-
-          <article class="workflow-card reveal" style="--d:.05s" data-tilt>
-            <div class="workflow-card__media">
-              <img src="workflow-6.jpeg" alt="WhatsApp AI Real Estate Agent workflow in n8n" loading="lazy" />
-            </div>
-            <div class="workflow-card__body">
-              <span class="pill">WhatsApp</span>
-              <h3>WhatsApp AI Real Estate Agent</h3>
-              <p>Handles property inquiries through WhatsApp text and voice notes, checks available listings, and replies in text or audio. It logs leads and alerts the owner when a high-intent inquiry comes in.</p>
-            </div>
           </article>
         </div>
       </div>
